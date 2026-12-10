@@ -1,0 +1,6 @@
+{
+  "name": "Lost & Found Detective",
+  "description": "AI-powered campus lost and found platform that matches lost and found items by image, description, date, and location with private ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
